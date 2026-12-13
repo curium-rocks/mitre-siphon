@@ -1,9 +1,9 @@
 dependencies:
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.33
+  version: 18.12.34
 - name: kafka
   repository: https://charts.bitnami.com/bitnami
   version: 32.4.3
-digest: sha256:c7bb2bf43f7f655b04ca5c7175efa6c93d7e8192b57edb70526c8a2c80957bac
-generated: "2026-12-10T04:33:14.175347971Z"
+digest: sha256:29f6438a79e8d39cd2ac17f77aa6c1d7779127affd86fdb69543919ed508c171
+generated: "2026-12-13T10:41:34.376004649Z"
